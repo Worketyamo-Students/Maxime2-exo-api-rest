@@ -1,0 +1,5 @@
+[
+{ "id": 1, "name": "Laptop", "price": 800, "stock": 5, "category": "tech" },
+{ "id": 2, "name": "Coffee", "price": 12, "stock": 100,"category": "food" },
+{ "id": 3, "name": "Book", "price": 25, "stock": 30, "category": "books" }
+]
